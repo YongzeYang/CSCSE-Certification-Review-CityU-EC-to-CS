@@ -1,3 +1,5 @@
+
+
 # 留服认证专业复核保姆级攻略 - 香港城市大学MScEC成功添加“计算机科学与技术”一级学科（通用模板与方法论）
 
 [![Creative Commons License](https://i.creativecommons.org/l/by-nc/4.0/88x31.png)](http://creativecommons.org/licenses/by-nc/4.0/)
@@ -8,7 +10,7 @@
 
 本项目记录并分享了作者在教育部留学服务中心（简称“留服中心”）学历学位认证完成后，成功进行专业领域复核的经历。作者毕业于香港城市大学(City University of Hong Kong)，获得了理学硕士（电子商贸）(MSc in Electronic Commerce)学位，初次认证结果为*“电子商贸”理学硕士*。通过复核，成功将专业名称修订为“**计算机科学与技术（电子商贸）**”理学硕士。
 
-本仓库提供了一套完整的复核申请材料模板（和详细的方法论，希望能帮助到：
+本仓库提供了一套完整的复核申请材料模板和详细的方法论，希望能帮助到：
 *   香港城市大学 (CityU) **MSc Electronic Commerce** 项目的学弟学妹。
 *   其他境外院校毕业，希望在留服认证结果的专业名称中添加或调整一级学科/学科门类的同学。
 
@@ -163,4 +165,3 @@ This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 In
 * 请务必**显著注明来源**（例如，链接到本 GitHub 仓库）。
 
  感谢您的理解与尊重，共同维护一个友好的开源共享环境。
-
